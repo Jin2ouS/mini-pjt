@@ -1,0 +1,16 @@
+# 비밀 정보
+.env
+*.env
+!.env.example
+
+# 실행 중 생성되는 데이터
+chroma_db/
+**/chroma_db/
+.store/
+**/.store/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
